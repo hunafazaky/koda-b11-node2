@@ -6,9 +6,12 @@ const userInput = async function (rl) {
 
   if (isValid) {
     console.log();
-    const [day, mon, year] = userDate.split("-");
+    const [
+day, mon, year
+] = userDate.split("-");
     console.log(`${day}/${mon}/${year}`);
-    rl.close();
+    console.log("=========================");
+    console.log();
     return;
   } else {
     console.log();
