@@ -1,0 +1,27 @@
+{
+  "name": "koda-b11-node2",
+  "version": "1.0.0",
+  "description": "convert time with moment.js",
+  "keywords": [
+    "node",
+    "moment.js"
+  ],
+  "homepage": "https://github.com/hunafazaky/koda-b11-node1#readme",
+  "bugs": {
+    "url": "https://github.com/hunafazaky/koda-b11-node1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hunafazaky/koda-b11-node1.git"
+  },
+  "license": "ISC",
+  "author": "hunafazaky",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "moment": "^2.31.0"
+  }
+}
