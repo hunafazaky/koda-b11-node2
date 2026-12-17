@@ -19,7 +19,7 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "node --watch index.js",
+    "start": "node index.js",
     "lint": "npx eslint ./src/*.js index.js",
     "lint:fix": "npx eslint ./src/*.js index.js --fix"
   },
