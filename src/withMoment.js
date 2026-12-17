@@ -1,7 +1,7 @@
 import moment from "moment";
 
 const userInput = async function (rl) {
-  const userDate = await rl.question("Masukkan Tanggal (contoh: 31-12-2025): ");
+  const userDate = await rl.question("Enter the date (example: 31-12-2025): ");
   const isValid = moment(userDate, "DD-MM-YYYY", true).isValid();
 
   if (isValid) {
@@ -9,13 +9,12 @@ const userInput = async function (rl) {
     const [
 day, mon, year
 ] = userDate.split("-");
-    console.log(`${day}/${mon}/${year}`);
-    console.log("=========================");
+    console.log(`New Date Format: ${day}/${mon}/${year}`);
     console.log();
     return;
   } else {
     console.log();
-    console.log("Format tanggal salah");
+    console.log("Invalid date format");
     await userInput(rl);
     return;
   }

@@ -4,15 +4,17 @@ import withoutMoment from "./src/withoutMoment.js";
 
 const rl = readline.createInterface({
   input: process.stdin,
-  output: process.stdout,
+  output: process.stdout
 });
 
 try {
-  console.log("Dengan Bantuan Moment.js");
-  console.log("------------------------");
+  console.log("┌───────────────────┐");
+  console.log("│ With Moment.js    │");
+  console.log("└───────────────────┘");
   await withMoment(rl);
-  console.log("Tanpa Bantuan Moment.js");
-  console.log("-----------------------");
+  console.log("┌───────────────────┐");
+  console.log("│ Without Moment.js │");
+  console.log("└───────────────────┘");
   await withoutMoment(rl);
   rl.close();
 } catch (error) {
