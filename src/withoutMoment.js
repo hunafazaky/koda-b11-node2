@@ -1,5 +1,5 @@
 const userInput = async function (rl) {
-  const userDate = await rl.question("Masukkan Tanggal (contoh: 31-12-2025): ");
+  const userDate = await rl.question("Enter the date (example: 31-12-2025): ");
   const date = validate(userDate.split("-"));
 
   if (date.status) {
@@ -16,7 +16,7 @@ const userInput = async function (rl) {
 };
 
 const validate = function (arrayOfDate) {
-  const wrongFormat = { status: false, output: "Format tanggal salah" };
+  const wrongFormat = { status: false, output: "Invalid date format" };
   if (arrayOfDate.length !== 3) return wrongFormat;
 
   const [
@@ -36,14 +36,14 @@ d, m, y
 
   if ([
 1, 3, 5, 7, 8, 10, 12
-].includes(m) && m > 31) return wrongFormat;
+].includes(m) && d > 31) return wrongFormat;
   if ([
 4, 6, 9, 11
-].includes(m) && m > 30) return wrongFormat;
+].includes(m) && d > 30) return wrongFormat;
 
   return {
     status: true,
-    output: `${d.toString()}/${m.toString().padStart(2, "0")}/${y.toString()}`,
+    output: `New Date Format: ${d.toString()}/${m.toString().padStart(2, "0")}/${y.toString()}`
   };
 };
 
